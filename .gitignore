@@ -1,0 +1,28 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Environment & Secrets
+.env
+*.secrets.json
+
+# Local data & logs
+data/bronze/*.json
+data/bronze/*.csv
+data/silver/*.parquet
+data/silver/*.csv
+data/gold/*.parquet
+data/gold/*.csv
+logs/*.log
+*.db
+*.sqlite3
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
