@@ -1,0 +1,38 @@
+﻿{
+  "name": "PL_SmartBuilding_IoT_Batch_ETL",
+  "properties": {
+    "description": "Medallion Batch ETL pipeline: ADLS Bronze -> Silver Clean -> Azure SQL Gold Star Schema",
+    "activities": [
+      {
+        "name": "Copy_Bronze_Telemetry_To_Staging",
+        "type": "Copy",
+        "inputs": [{ "referenceName": "DS_ADLS_Bronze_IoT_CSV", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "DS_ADLS_Silver_Staging", "type": "DatasetReference" }],
+        "typeProperties": {
+          "source": { "type": "DelimitedTextSource" },
+          "sink": { "type": "ParquetSink" }
+        }
+      },
+      {
+        "name": "Transform_Silver_And_Flag_Anomalies",
+        "type": "ExecuteDataFlow",
+        "dependsOn": [{ "activity": "Copy_Bronze_Telemetry_To_Staging", "dependencyConditions": ["Succeeded"] }],
+        "typeProperties": {
+          "dataflow": { "referenceName": "DF_SmartBuilding_Clean_And_ZScore", "type": "DataFlowReference" }
+        }
+      },
+      {
+        "name": "Load_Gold_StarSchema_AzureSQL",
+        "type": "Copy",
+        "dependsOn": [{ "activity": "Transform_Silver_And_Flag_Anomalies", "dependencyConditions": ["Succeeded"] }],
+        "inputs": [{ "referenceName": "DS_ADLS_Gold_Parquet", "type": "DatasetReference" }],
+        "outputs": [{ "referenceName": "DS_AzureSQL_Fact_Zone_Hourly", "type": "DatasetReference" }],
+        "typeProperties": {
+          "source": { "type": "ParquetSource" },
+          "sink": { "type": "AzureSqlSink", "writeBehavior": "upsert" }
+        }
+      }
+    ],
+    "annotations": ["DEPI", "SmartBuilding", "MedallionETL"]
+  }
+}

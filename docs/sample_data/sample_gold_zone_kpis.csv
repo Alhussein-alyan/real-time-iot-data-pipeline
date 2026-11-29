@@ -1,0 +1,5 @@
+zone_id,reading_date,reading_hour,avg_temp_c,max_temp_c,avg_humidity_pct,avg_co2_ppm,total_power_kw,avg_occupancy,anomaly_count,reading_count
+ZONE-CNF,2026-11-29,21,22.35,23.82,49.45,688.48,299.21,11.36,3,50
+ZONE-HVC,2026-11-29,21,22.97,39.03,49.11,601.16,1173.85,0.4,4,50
+ZONE-SRV,2026-11-29,21,20.87,22.88,48.47,544.54,768.89,0.44,5,50
+ZONE-WRK,2026-11-29,21,22.49,24.33,47.72,644.56,400.96,22.62,0,50
