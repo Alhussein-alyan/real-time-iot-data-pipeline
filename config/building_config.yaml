@@ -1,0 +1,90 @@
+﻿building:
+  building_id: "BLDG-CAI-01"
+  building_name: "SmartBuild HQ Tower"
+  city: "Cairo"
+
+simulation:
+  interval_seconds: 5
+  anomaly_probability: 0.08
+  output_bronze_dir: "data/bronze"
+
+zones:
+  - zone_id: "ZONE-SRV"
+    zone_name: "Server Room"
+    floor: 1
+    criticality: "HIGH"
+    sensors: ["SNS-SRV-01", "SNS-SRV-02"]
+    normal_range:
+      temperature_c: [19.0, 23.0]
+      humidity_pct: [42.0, 52.0]
+      co2_ppm: [400, 600]
+      power_kw: [12.0, 18.0]
+      occupancy_count: [0, 2]
+    thresholds:
+      temp_min: 16.0
+      temp_max: 27.0
+      humidity_min: 35.0
+      humidity_max: 60.0
+      co2_max: 1000
+      power_max: 24.0
+      idle_power_waste_kw: 20.0
+
+  - zone_id: "ZONE-WRK"
+    zone_name: "Open Workspace"
+    floor: 2
+    criticality: "MEDIUM"
+    sensors: ["SNS-WRK-01", "SNS-WRK-02"]
+    normal_range:
+      temperature_c: [21.0, 24.5]
+      humidity_pct: [40.0, 55.0]
+      co2_ppm: [450, 850]
+      power_kw: [5.0, 11.0]
+      occupancy_count: [5, 40]
+    thresholds:
+      temp_min: 18.0
+      temp_max: 28.0
+      humidity_min: 30.0
+      humidity_max: 65.0
+      co2_max: 1100
+      power_max: 16.0
+      idle_power_waste_kw: 8.0
+
+  - zone_id: "ZONE-CNF"
+    zone_name: "Conference Hall"
+    floor: 4
+    criticality: "MEDIUM"
+    sensors: ["SNS-CNF-01", "SNS-CNF-02"]
+    normal_range:
+      temperature_c: [20.5, 24.0]
+      humidity_pct: [40.0, 55.0]
+      co2_ppm: [450, 900]
+      power_kw: [3.0, 9.0]
+      occupancy_count: [0, 30]
+    thresholds:
+      temp_min: 18.0
+      temp_max: 27.5
+      humidity_min: 30.0
+      humidity_max: 65.0
+      co2_max: 1200
+      power_max: 14.0
+      idle_power_waste_kw: 6.5
+
+  - zone_id: "ZONE-HVC"
+    zone_name: "HVAC Mechanical Room"
+    floor: 0
+    criticality: "HIGH"
+    sensors: ["SNS-HVC-01", "SNS-HVC-02"]
+    normal_range:
+      temperature_c: [18.0, 28.0]
+      humidity_pct: [35.0, 60.0]
+      co2_ppm: [400, 700]
+      power_kw: [18.0, 30.0]
+      occupancy_count: [0, 2]
+    thresholds:
+      temp_min: 12.0
+      temp_max: 35.0
+      humidity_min: 25.0
+      humidity_max: 75.0
+      co2_max: 1000
+      power_max: 38.0
+      idle_power_waste_kw: 34.0
