@@ -4,7 +4,7 @@
 
 **Enterprise Hybrid Lambda Architecture · DEPI Microsoft Data Engineer Graduation Project**
 
-<p><code>DEPI Microsoft Data Engineer</code> · <code>Python 3.12+</code> · <code>Microsoft SQL Server</code> · <code>Azure Cloud</code> · <code>Streamlit 6-Page Command Center</code> · <code>7/7 Tests Passing</code> · <code>11.1k events/sec</code></p>
+<p><img src="docs/badges/depi.svg" alt="DEPI" /> <img src="docs/badges/python.svg" alt="Python" /> <img src="docs/badges/sql.svg" alt="SQL Server" /> <img src="docs/badges/streamlit.svg" alt="Streamlit" /> <img src="docs/badges/tests.svg" alt="Tests" /> <img src="docs/badges/perf.svg" alt="Throughput" /></p>
 
 </div>
 
@@ -96,3 +96,4 @@ See `docs/azure_deployment_guide.md` for the 10-minute FinOps-safe setup of **Az
 | **Milestone 2: Batch ETL & SQL DW** | `batch_etl.py`, `schema_azure_sql.sql`, `load_sql_server.py`, `iot_batch_etl_pipeline.json` | ✅ Complete |
 | **Milestone 3: Streaming & Alerts** | `stream_processor.py`, `asa_streaming_alerts.sql`, `sample_alerts.log` | ✅ Complete |
 | **Milestone 4: Dashboard & Report** | 6-Page Streamlit Command Center & Final Technical PDF Report | ✅ Complete |
+
