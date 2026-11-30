@@ -4,14 +4,7 @@
 
 **Enterprise Hybrid Lambda Architecture · DEPI Microsoft Data Engineer Graduation Project**
 
-<p>
-  <img src="[https://img.shields.io/badge/DEPI-Microsoft%20Data%20Engineer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white](https://img.shields.io/badge/DEPI-Microsoft%20Data%20Engineer-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)" alt="DEPI" />
-  <img src="[https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)" alt="Python" />
-  <img src="[https://img.shields.io/badge/SQL%20Server-Star%20Schema-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-Star%20Schema-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)" alt="SQL Server" />
-  <img src="[https://img.shields.io/badge/Streamlit-6--Page%20Command%20Center-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white](https://img.shields.io/badge/Streamlit-6--Page%20Command%20Center-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)" alt="Streamlit" />
-  <img src="[https://img.shields.io/badge/Unit%20Tests-7%2F7%20Passing-10B981?style=for-the-badge](https://img.shields.io/badge/Unit%20Tests-7%2F7%20Passing-10B981?style=for-the-badge)" alt="Tests" />
-  <img src="[https://img.shields.io/badge/Throughput-11.1k%20events%2Fsec-0EA5E9?style=for-the-badge](https://img.shields.io/badge/Throughput-11.1k%20events%2Fsec-0EA5E9?style=for-the-badge)" alt="Benchmark" />
-</p>
+<p><code>DEPI Microsoft Data Engineer</code> · <code>Python 3.12+</code> · <code>Microsoft SQL Server</code> · <code>Azure Cloud</code> · <code>Streamlit 6-Page Command Center</code> · <code>7/7 Tests Passing</code> · <code>11.1k events/sec</code></p>
 
 </div>
 
