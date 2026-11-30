@@ -1,4 +1,4 @@
-# Microsoft Azure 10-Minute Activation Guide (FinOps-Safe)
+# Microsoft Azure 10-Minute Activation Guide
 
 Follow these steps 1 day before the DEPI defense to run the entire SmartBuild IoT pipeline live on Microsoft Azure for under $2 total cost, then tear it down cleanly after the presentation.
 
