@@ -58,11 +58,9 @@ Measured via `scripts/benchmark_pipeline.py` (Bronze → Silver cleaning → Gol
 | **5,000** | `0.461 s` | `10,845.3 events/sec` | `0.092 ms` | `6.04 MB` | 402 |
 | **10,000** | **`0.897 s`** | **`11,153.6 events/sec`** | **`0.090 ms`** | **`12.07 MB`** | 872 |
 
----
-
 ## Quickstart Guide
 
-```bash
+```
 git clone https://github.com/el-sayedsamir/real-time-iot-data-pipeline.git
 cd real-time-iot-data-pipeline
 python -m venv .venv
@@ -70,30 +68,39 @@ python -m venv .venv
 pip install -r requirements.txt
 copy .env.example .env
 
-python src/simulator/iot_simulator.py --cycles 25 --interval 1 --mode local
+# 1. Generate & ingest telemetry (local or hybrid with Azure Event Hubs + ADLS Gen2)
+python src/simulator/iot_simulator.py --cycles 25 --interval 1 --mode hybrid
+
+# 2. Run Batch ETL (Bronze -> Silver -> Gold SQLite DW + ADLS Parquet)
 python src/batch_etl/batch_etl.py
-python src/batch_etl/load_sql_server.py
+
+# 3. Run Real-Time Stream & Alert Processor
 python src/streaming/stream_processor.py --mode local --replay
+
+# 4. Launch 6-Page Streamlit Command Center
 streamlit run src/dashboard/app.py
 ```
 
+> **Active Gold Layer:** Uses local SQLite Star Schema (`data/gold/smart_building_dw.db`) + Azure Data Lake Storage Gen2 Parquet (`silver/` & `gold/`) out-of-the-box. Azure SQL / SQL Server loading (`src/batch_etl/load_sql_server.py`) is supported optionally when `AZURE_SQL_*` variables are configured in `.env`.
+
 ### Automated Tests & Performance Benchmark
-```bash
+
+```
 python -m unittest discover -s tests -v
 python scripts/benchmark_pipeline.py
 ```
 
 ### Microsoft Azure Cloud Activation
+
 See `docs/azure_deployment_guide.md` for the 10-minute FinOps-safe setup of **Azure Event Hubs**, **ADLS Gen2**, **Azure Data Factory**, **Azure Stream Analytics**, and **Azure SQL Database**.
 
 ---
 
 ## DEPI Milestone Verification
 
-| Milestone | Key Deliverables | Status |
-| :--- | :--- | :---: |
-| **Milestone 1: Simulation & Ingestion** | `iot_simulator.py`, `building_config.yaml`, `sample_iot_telemetry.csv` | ✅ Complete |
-| **Milestone 2: Batch ETL & SQL DW** | `batch_etl.py`, `schema_azure_sql.sql`, `load_sql_server.py`, `iot_batch_etl_pipeline.json` | ✅ Complete |
-| **Milestone 3: Streaming & Alerts** | `stream_processor.py`, `asa_streaming_alerts.sql`, `sample_alerts.log` | ✅ Complete |
-| **Milestone 4: Dashboard & Report** | 6-Page Streamlit Command Center & Final Technical PDF Report | ✅ Complete |
-
+| Milestone | Key Deliverables | Status | 
+| ----- | ----- | ----- | 
+| **Milestone 1: Simulation & Ingestion** | `iot_simulator.py`, `building_config.yaml`, `sample_iot_telemetry.csv` | ✅ Complete | 
+| **Milestone 2: Batch ETL & SQL DW** | `batch_etl.py`, `schema_azure_sql.sql`, `load_sql_server.py`, `iot_batch_etl_pipeline.json` | ✅ Complete | 
+| **Milestone 3: Streaming & Alerts** | `stream_processor.py`, `asa_streaming_alerts.sql`, `sample_alerts.log` | ✅ Complete | 
+| **Milestone 4: Dashboard & Report** | 6-Page Streamlit Command Center & Final Technical PDF Report | ✅ Complete | 

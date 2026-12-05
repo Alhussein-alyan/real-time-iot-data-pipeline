@@ -89,7 +89,7 @@ with c1:
         hover_data=["sensor_id", "anomaly_reason"],
         labels={"event_timestamp": "", "humidity_pct": "% RH", "zone_name": "Zone"},
     )
-    fig_h.update_traces(line=dict(width=2, shape="linear"))
+    fig_h.update_traces(line=dict(width=2, shape="spline"))
     hum_anoms = hum_sorted[hum_sorted["anomaly_reason"].str.contains("HUMIDITY", na=False)]
     if not hum_anoms.empty:
         fig_h.add_trace(go.Scatter(
