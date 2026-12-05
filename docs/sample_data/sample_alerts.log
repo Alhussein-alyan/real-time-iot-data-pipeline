@@ -1,0 +1,16 @@
+2026-11-30 00:09:01,583 | INFO | Streaming from local file: data\bronze\iot_telemetry_20261129.jsonl (replay=True)
+2026-11-30 00:09:01,597 | WARNING | [WARNING] HUMIDITY_BREACH | Humidity breach in Server Room (SNS-SRV-02): 79.54% (limit 60.0%)
+2026-11-30 00:09:01,607 | WARNING | [WARNING] HUMIDITY_BREACH | Humidity breach in HVAC Mechanical Room (SNS-HVC-02): 92.96% (limit 75.0%)
+2026-11-30 00:09:01,612 | WARNING | [CRITICAL] POWER_OVERLOAD | Power overload in Server Room (SNS-SRV-02): 26.58 kW > 24.0 kW
+2026-11-30 00:09:01,616 | WARNING | [CRITICAL] CO2_VENTILATION_FAULT | High CO2 in HVAC Mechanical Room (SNS-HVC-01): 1827 ppm > 1000 ppm
+2026-11-30 00:09:01,622 | WARNING | [WARNING] SENSOR_MALFUNCTION | Null temperature glitch in Server Room (SNS-SRV-02)
+2026-11-30 00:09:01,627 | WARNING | [WARNING] SENSOR_MALFUNCTION | Null temperature glitch in Server Room (SNS-SRV-02)
+2026-11-30 00:09:01,631 | WARNING | [WARNING] CO2_VENTILATION_FAULT | High CO2 in Server Room (SNS-SRV-01): 1310 ppm > 1000 ppm
+2026-11-30 00:09:01,636 | WARNING | [WARNING] ENERGY_WASTE_IDLE | Idle energy waste in Conference Hall (SNS-CNF-01): 6.67 kW with 0 occupancy
+2026-11-30 00:09:01,640 | WARNING | [WARNING] CO2_VENTILATION_FAULT | High CO2 in Server Room (SNS-SRV-02): 1329 ppm > 1000 ppm
+2026-11-30 00:09:01,644 | WARNING | [CRITICAL] CO2_VENTILATION_FAULT | High CO2 in HVAC Mechanical Room (SNS-HVC-02): 1781 ppm > 1000 ppm
+2026-11-30 00:09:01,649 | WARNING | [WARNING] HUMIDITY_BREACH | Humidity breach in Conference Hall (SNS-CNF-02): 80.3% (limit 65.0%)
+2026-11-30 00:09:01,653 | WARNING | [CRITICAL] POWER_OVERLOAD | Power overload in Server Room (SNS-SRV-02): 24.87 kW > 24.0 kW
+2026-11-30 00:09:01,657 | WARNING | [WARNING] ENERGY_WASTE_IDLE | Idle energy waste in Conference Hall (SNS-CNF-02): 8.29 kW with 0 occupancy
+2026-11-30 00:09:01,661 | WARNING | [CRITICAL] OVERHEAT_BREACH | Overheat in HVAC Mechanical Room (SNS-HVC-02): 39.03C > 35.0C
+2026-11-30 00:09:01,664 | INFO | Stream processing complete | events_processed=200 | new_alerts_raised=14

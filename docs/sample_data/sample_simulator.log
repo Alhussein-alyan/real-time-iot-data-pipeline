@@ -1,0 +1,26 @@
+﻿2026-11-29 23:49:19,477 | INFO | Starting Smart Building Simulator | mode=local | interval=1s | cycles=25
+2026-11-29 23:49:19,479 | INFO | Cycle 1 | emitted=8 events | anomalies=0
+2026-11-29 23:49:20,481 | INFO | Cycle 2 | emitted=8 events | anomalies=0
+2026-11-29 23:49:21,484 | INFO | Cycle 3 | emitted=8 events | anomalies=0
+2026-11-29 23:49:22,487 | INFO | Cycle 4 | emitted=8 events | anomalies=2
+2026-11-29 23:49:23,490 | INFO | Cycle 5 | emitted=8 events | anomalies=1
+2026-11-29 23:49:24,494 | INFO | Cycle 6 | emitted=8 events | anomalies=0
+2026-11-29 23:49:25,497 | INFO | Cycle 7 | emitted=8 events | anomalies=0
+2026-11-29 23:49:26,500 | INFO | Cycle 8 | emitted=8 events | anomalies=0
+2026-11-29 23:49:27,504 | INFO | Cycle 9 | emitted=8 events | anomalies=1
+2026-11-29 23:49:28,508 | INFO | Cycle 10 | emitted=8 events | anomalies=0
+2026-11-29 23:49:29,512 | INFO | Cycle 11 | emitted=8 events | anomalies=0
+2026-11-29 23:49:30,514 | INFO | Cycle 12 | emitted=8 events | anomalies=1
+2026-11-29 23:49:31,517 | INFO | Cycle 13 | emitted=8 events | anomalies=1
+2026-11-29 23:49:32,519 | INFO | Cycle 14 | emitted=8 events | anomalies=1
+2026-11-29 23:49:33,522 | INFO | Cycle 15 | emitted=8 events | anomalies=1
+2026-11-29 23:49:34,525 | INFO | Cycle 16 | emitted=8 events | anomalies=1
+2026-11-29 23:49:35,528 | INFO | Cycle 17 | emitted=8 events | anomalies=0
+2026-11-29 23:49:36,531 | INFO | Cycle 18 | emitted=8 events | anomalies=1
+2026-11-29 23:49:37,535 | INFO | Cycle 19 | emitted=8 events | anomalies=1
+2026-11-29 23:49:38,538 | INFO | Cycle 20 | emitted=8 events | anomalies=0
+2026-11-29 23:49:39,540 | INFO | Cycle 21 | emitted=8 events | anomalies=1
+2026-11-29 23:49:40,543 | INFO | Cycle 22 | emitted=8 events | anomalies=0
+2026-11-29 23:49:41,546 | INFO | Cycle 23 | emitted=8 events | anomalies=0
+2026-11-29 23:49:42,548 | INFO | Cycle 24 | emitted=8 events | anomalies=0
+2026-11-29 23:49:43,551 | INFO | Cycle 25 | emitted=8 events | anomalies=0
